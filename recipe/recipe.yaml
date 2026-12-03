@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: hstream
-  version: "0.5.1"
+  version: "0.6.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/hstream-${{ version }}.tar.gz
-  sha256: 8d20cc7153370f9f79c193cb5d7bd7ae14d1b22096edd692444ad83c303b007f
+  sha256: c18b1288a9d7a2c1589cecdb952db2382df01b69db7eb3e54106397393728002
 
 build:
   number: 0
